@@ -1,0 +1,17 @@
+.sort__select {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  font-size: 18px;
+  color: aliceblue;
+  padding: 8px 10px;
+  border: 1px solid rgb(195, 188, 87);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: background-color 100ms ease-in-out;
+
+  &:hover,
+  &:focus {
+    background-color: rgb(83, 88, 59);
+  }
+}

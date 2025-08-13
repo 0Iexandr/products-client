@@ -1,0 +1,44 @@
+.modal {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100vw;
+  height: 100vh;
+  opacity: 0;
+  visibility: hidden;
+  background-color: rgba(0, 0, 0, 0.257);
+  z-index: 4;
+  transition:
+    opacity 300ms ease,
+    visibility 300ms;
+
+  &.open {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .modal__content {
+    position: absolute;
+    top: 0;
+    right: -100vw;
+    width: fit-content;
+    height: fit-content;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(31, 36, 44);
+    transition: right 300ms ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 20px;
+    padding: 40px 40px;
+    border-radius: 10px;
+    overflow-y: auto;
+    max-height: 100vh;
+
+    &.open {
+      right: 0;
+    }
+  }
+}
